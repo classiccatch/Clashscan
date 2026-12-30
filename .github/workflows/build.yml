@@ -1,8 +1,8 @@
-
 name: Build Clash Royale Scanner
 
 on:
   workflow_dispatch:
+  push:
 
 jobs:
   build:
